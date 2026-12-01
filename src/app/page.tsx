@@ -44,7 +44,7 @@ export default function HomePage() {
 
       <section id="features" className="features" aria-labelledby="features-title">
         <p className="eyebrow">WHAT WE&apos;RE BUILDING</p>
-        <h2 id="features-title">Three ways to make searching simpler</h2>
+        <h2 id="features-title">Three ways to find your next home</h2>
         <div className="feature-grid">
           {features.map((feature) => (
             <article className="feature-card" key={feature.title}>
